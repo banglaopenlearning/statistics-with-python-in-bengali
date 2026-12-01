@@ -13,6 +13,11 @@ book:
   repo-url: https://github.com/banglaopenlearning/statistics-with-python-in-bengali
   site-url: https://banglaopenlearning.github.io/statistics-with-python-in-bengali/
   repo-actions: [edit, issue]
+  sidebar:
+    tools:
+      - icon: house
+        href: https://banglaopenlearning.github.io/
+        text: "বাংলায় মুক্তশিক্ষা ল্যাব"
   search: true
   chapters:
     - index.qmd
@@ -31,6 +36,7 @@ book:
     - 15-normal-distribution.qmd
     - 16-sampling-distribution.qmd
   page-footer:
+    left: "[বাংলায় মুক্তশিক্ষা ল্যাব](https://banglaopenlearning.github.io/)"
     center: "বাংলায় মুক্তশিক্ষা ল্যাব · লেখা CC BY-SA 4.0 · কোড MIT"
 
 # Code runs on your computer once; the results are saved in _freeze/ and reused when publishing.

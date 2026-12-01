@@ -1,0 +1,5 @@
+# Tell GitHub which files are generated, so the repo is not labelled "JavaScript"
+_freeze/** linguist-generated=true
+*_files/** linguist-generated=true
+# Count the book chapters themselves
+*.qmd linguist-detectable=true linguist-language=Markdown

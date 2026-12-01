@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this book, please cite it as below."
+title: "পাইথন দিয়ে পরিসংখ্যান (Statistics with Python, in Bengali)"
+authors:
+  - family-names: Sammak
+    given-names: Musabbir Hasan
+    affiliation: "Bangla Open Learning Lab"
+date-released: "2026-11-25"
+url: "https://banglaopenlearning.github.io/statistics-with-python-in-bengali/"
+repository-code: "https://github.com/banglaopenlearning/statistics-with-python-in-bengali"
+license: CC-BY-SA-4.0
+keywords:
+  - statistics
+  - python
+  - bengali
+  - open textbook
+  - open educational resources
+preferred-citation:
+  type: book
+  title: "পাইথন দিয়ে পরিসংখ্যান (Statistics with Python, in Bengali)"
+  authors:
+    - family-names: Sammak
+      given-names: Musabbir Hasan
+  publisher:
+    name: "Bangla Open Learning Lab"
+  year: 2026
+  url: "https://banglaopenlearning.github.io/statistics-with-python-in-bengali/"
