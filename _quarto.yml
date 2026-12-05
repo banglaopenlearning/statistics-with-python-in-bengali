@@ -29,6 +29,9 @@ book:
     - 05-data-collection.qmd
     - 06-frequency-tables.qmd
     - 07-visualization.qmd
+    - 08-ungrouped-summary.qmd
+    - 09-grouped-summary.qmd
+    - 10-shape.qmd
     - 11-correlation.qmd
     - 12-probability.qmd
     - 13-random-variables.qmd
