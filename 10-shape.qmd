@@ -701,41 +701,6 @@ $\mu_{\text{৪}}$-এর টেবিলে দেখেছি, কেন্দ
 এমন বিন্যাস বানানো যায়, যার চূড়া একদম চ্যাপ্টা অথচ সূচালতা অনেক বেশি, কারণ তার লেজ ভারী।
 :::
 
-নিচের চিত্রে একই গড় আর একই পরিমিত ব্যবধানের দুটি বিন্যাস দেখা যাক।
-
-```{python}
-#| fig-cap: "একই গড় আর পরিমিত ব্যবধান, কিন্তু লেজের ভার আলাদা"
-x = np.linspace(-6, 6, 1000)
-normal = stats.norm(0, 1)
-df = 5
-heavy = stats.t(df, scale=np.sqrt((df - 2) / df))   # পরিমিত ব্যবধান ১ করার জন্য
-
-print("পরিমিত ব্যবধান", round(normal.std(), 3), "আর", round(heavy.std(), 3))
-print("অতিরিক্ত সূচালতা", normal.stats(moments="k"), "আর", heavy.stats(moments="k"))
-print("কেন্দ্র থেকে ৩ পরিমিত ব্যবধানের বেশি দূরে, পরিমিত বিন্যাসে",
-      round(2 * normal.sf(3) * 100, 2), "% আর ভারী লেজে", round(2 * heavy.sf(3) * 100, 2), "%")
-
-fig, axes = plt.subplots(1, 2, figsize=(11, 3.6))
-for ax, xlim, title in [(axes[0], (-5, 5), "পুরো বিন্যাস"), (axes[1], (2.5, 5.5), "ডানের লেজ, বড় করে")]:
-    mask = (x >= xlim[0]) & (x <= xlim[1])
-    ax.plot(x[mask], normal.pdf(x[mask]), color="#2b5c8a", linewidth=2, label="পরিমিত, মেসোকার্টিক")
-    ax.plot(x[mask], heavy.pdf(x[mask]), color="#c0392b", linewidth=2, linestyle="--", label="ভারী লেজ, লেপটোকার্টিক")
-    ax.set_title(title, fontsize=12)
-    ax.set_yticks([])
-    ax.spines[["top", "right", "left"]].set_visible(False)
-axes[0].set_xticks([-4, -2, 0, 2, 4])
-axes[0].set_xticklabels(["−৪", "−২", "০", "২", "৪"])
-axes[1].set_xticks([3, 4, 5])
-axes[1].set_xticklabels(["৩", "৪", "৫"])
-axes[0].legend(frameon=False, loc="upper left", fontsize=9)
-plt.tight_layout()
-plt.show()
-```
-
-দুটির পরিমিত ব্যবধান একই, ১।
-কিন্তু কেন্দ্র থেকে ৩ পরিমিত ব্যবধানের বেশি দূরের মান পরিমিত বিন্যাসে আসে মাত্র ০.২৭% ক্ষেত্রে, আর ভারী লেজের বিন্যাসে প্রায় ১.১৭% ক্ষেত্রে, চার গুণেরও বেশি।
-শেয়ারবাজারের দৈনিক ওঠানামা বা সার্ভারের রেসপন্স টাইমের মতো ডেটায় লেজ প্রায়ই ভারী, তাই পরিমিত বিন্যাস ধরে নিলে বড় ধসের ঝুঁকি অনেক কম দেখায়।
-
 এবার আমাদের বাগের ডেটার সব পরিঘাত পাইথনে হিসাব করা যাক।
 
 ```{python}
