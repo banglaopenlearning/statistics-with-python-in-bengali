@@ -38,6 +38,8 @@ book:
     - 14-binomial-poisson.qmd
     - 15-normal-distribution.qmd
     - 16-sampling-distribution.qmd
+    - 17-hypothesis-testing.qmd
+    - 18-regression.qmd
   page-footer:
     left: "[বাংলায় মুক্তশিক্ষা ল্যাব](https://banglaopenlearning.github.io/)"
     center: "বাংলায় মুক্তশিক্ষা ল্যাব · লেখা CC BY-SA 4.0 · কোড MIT"
